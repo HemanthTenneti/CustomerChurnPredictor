@@ -2,6 +2,8 @@
 
 **GenAI-powered Agentic Customer Retention System for Telecom Churn Prediction**
 
+**Try it:** [Hugging Face Space](https://huggingface.co/spaces/hemanth10etii/customer-churn-prediction)
+
 ---
 
 ## Architecture
